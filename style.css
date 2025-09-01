@@ -1,0 +1,20 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#0b0b0b;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+small{opacity:.75}
+.app{display:grid;grid-template-columns:380px 1fr;gap:16px;min-height:100vh;padding:16px}
+.panel{background:#111;border:1px solid #222;border-radius:12px;padding:16px}
+.controls h1{font-size:20px;margin-bottom:12px}
+.row{display:grid;gap:6px;margin-bottom:12px}
+.row.two{grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:13px;color:#cfcfcf}
+input[type=text],input[type=number]{background:#0f0f0f;color:#fff;border:1px solid #2a2a2a;border-radius:8px;padding:10px 12px;font-size:14px;outline:none}
+input[type=text]:focus,input[type=number]:focus{border-color:#444}
+.actions{display:flex;gap:10px}
+button{background:#fff;color:#000;border:none;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer}
+button.ghost{background:transparent;color:#fff;border:1px solid #2a2a2a}
+.stage{display:grid;place-items:center;aspect-ratio:1/1;overflow:hidden;background:#000}
+canvas{width:100%;height:100%;display:block;border-radius:10px}
+.downloads{margin-top:8px}
+a.hidden{display:none}
+footer.credits{opacity:.65;text-align:center;padding:10px 16px}
+@media (max-width:980px){.app{grid-template-columns:1fr;grid-template-rows:auto 1fr}}
